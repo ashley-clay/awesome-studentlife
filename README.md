@@ -6,6 +6,7 @@ For discounts, software offers, and course resources, see [Awesome Student Resou
 
 ## Contents
 
+- [Campus dining](#campus-dining)
 - [Campus navigation](#campus-navigation)
 - [Scheduling & student portals](#scheduling--student-portals)
 - [Student communities](#student-communities)
@@ -13,6 +14,10 @@ For discounts, software offers, and course resources, see [Awesome Student Resou
 - [License](#license)
 
 ---
+
+## Campus dining
+
+- **[myEats](https://github.com/ashley-clay/myeats)**: Open-source app that turns a school's public dining hall menu into a plate that fits a student's diet and allergies, and lists campus events with free food.
 
 ## Campus navigation
 
